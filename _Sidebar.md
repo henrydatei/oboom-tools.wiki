@@ -1,0 +1,9 @@
+- empty-recycle-bin.sh
+- last-uploads.sh
+- list-all-files.sh
+- login.sh
+- mkdir.sh
+- remote-upload-list.sh
+- remote-upload.sh
+- restart-uploads.sh
+- security-pin.sh
